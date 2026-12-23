@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>99 INFOD</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  width: 90%;
+  max-width: 380px;
+  background: #111;
+  padding: 30px;
+  border: 1px solid #333;
+  border-radius: 18px;
+  text-align: center;
+}
+.logo {
+  font-size: 42px;
+  font-weight: 900;
+  font-style: italic;
+}
+.logo span {
+  color: #FFD600;
+}
+p {
+  color: #999;
+  font-size: 13px;
+}
+input {
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  background: #1c1c1c;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+  outline: none;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  background: #FFD600;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#mensagem {
+  margin-top: 15px;
+  color: #FFD600;
+}
+footer {
+  margin-top: 25px;
+  color: #777;
+  font-size: 11px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="logo">
+    <span>99</span> INFOD
+  </div>
+
+  <p>TECNOLOGIA & DESIGN DIGITAL</p>
+
+  <h2>Área de acesso</h2>
+
+  <input id="key" type="text"
+  placeholder="Digite sua key">
+
+  <button onclick="acessar()">
+    ACESSAR
+  </button>
+
+  <p id="mensagem"></p>
+
+  <footer>
+    © 2026 99 INFOD<br>
+    Plataforma demonstrativa independente.
+    Sem vínculo com Free Fire.
+  </footer>
+</div>
+
+<script>
+function acessar() {
+  const key = document.getElementById("key").value;
+  const msg = document.getElementById("mensagem");
+
+  if (key.trim() === "2027") {
+    window.location.href = "painel.html";
+  } else {
+    msg.innerText = "Chave inválida!";
+    msg.style.color = "#ff4444";
+  }
+}
+</script>
+
+</body>
+</html>
